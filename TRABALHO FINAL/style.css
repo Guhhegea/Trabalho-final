@@ -1,0 +1,147 @@
+body {
+  background-color: #0c4f86;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+section h2 {
+  color: #ffffff;
+  margin-bottom: 20px;
+  text-align: center;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.7);
+}
+
+.navbar {
+  background-color: #59e4e9 !important;
+}
+
+.nav-link {
+  color: #0145ff !important;
+}
+
+.nav-link:hover {
+  color: #55cbe9 !important;
+}
+
+.card {
+  background-color: #1474b4;
+  color: #fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(9, 223, 159, 0.3);
+}
+
+.price {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #dfd9d9;
+  font-size: 0.9rem;
+  margin-left: 6px;
+}
+    /* ====== NAVBAR MODERNA ====== */
+.navbar {
+  background: linear-gradient(90deg, #202568, #116be2);
+  border-bottom: 2px solid #000c79;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 204, 255, 0.15);
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.navbar-brand.logo {
+  font-size: 2.2rem;
+  color: #00b7ff !important;
+  letter-spacing: 1px;
+  text-shadow: 0 0 15px rgba(81, 156, 206, 0.8);
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand.logo:hover {
+  transform: scale(1.1);
+}
+
+.navbar-nav .nav-link {
+  color: #e0e0e0 !important;
+  font-weight: 500;
+  font-size: 1.1rem;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #00c3ff !important;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: #ffffff;
+  transition: all 0.3s ease-in-out;
+  transform: translateX(-50%);
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 60%;
+}
+
+.navbar-toggler {
+  border-color: #008cff;
+}
+.navbar-toggler-icon {
+  filter: invert(100%);
+}
+
+/* ====== BARRA DE PESQUISA ====== */
+.search-bar input {
+  background-color: #ffffff;
+  color: #ffffff;
+  border: 2px solid #00b7ff;
+  border-radius: 30px;
+  padding: 10px 20px;
+  width: 250px;
+  transition: all 0.3s ease;
+}
+
+.search-bar input::placeholder {
+  color: #2fd6db;
+}
+
+.search-bar input:focus {
+  width: 320px;
+  background-color: #000;
+  outline: none;
+  box-shadow: 0 0 10px #00ccff;
+}
+  
+.search-bar button {
+  border-radius: 30px;
+  font-weight: 600;
+  color: #000;
+  background-color: #008cff;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.search-bar button:hover {
+  background-color: #1100ff;
+  transform: scale(1.05);
+}
+
+/* ====== FIXAR MENU E ESPAÇO NO TOPO ====== */
+body {
+  padding-top: 110px;
+}
+
+

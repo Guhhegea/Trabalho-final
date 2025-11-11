@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resident Evil Biohazard - GuPlay</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 shadow-sm fixed-top">
+        <div class="container flex-column flex-lg-row justify-content-between align-items-center">
+            <!-- LOGO -->
+            <a class="navbar-brand fw-bold text-warning fs-2 logo mb-2 mb-lg-0" href="index.html">
+                🎮 GuPlay
+            </a>
+
+            <!-- TOGGLER MOBILE -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- LINKS + PESQUISA -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav mx-auto text-center">
+                    <li class="nav-item mx-3"><a class="nav-link active" href="index.html">Início</a></li>
+                    <li class="nav-item mx-3"><a class="nav-link" href="#featured">Destaques</a></li>
+                    <li class="nav-item mx-3"><a class="nav-link" href="#discounts">Promoções</a></li>
+                    <li class="nav-item mx-3"><a class="nav-link" href="#bestsellers">Mais vendidos</a></li>
+                </ul>
+
+                <!-- BARRA DE PESQUISA -->
+                <form class="d-flex mt-3 mt-lg-0 position-relative search-bar">
+                    <input id="search" class="form-control me-2" type="search" placeholder="🔍 Buscar jogos..."
+                        aria-label="Pesquisar">
+                    <button class="btn btn-warning" type="button">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Conteúdo do produto -->
+    <main class="container my-5 flex-grow-1">
+        <div class="row">
+            <div class="col-lg-6 mb-4">
+                <!-- Carrossel de imagens -->
+                <div id="carouselProduto1" class="carousel slide rounded shadow" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded">
+                        <div class="carousel-item active">
+                            <img src="img/re1.jpg" class="d-block w-100 rounded"
+                                alt="Shadow Quest imagem 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/re2.jpg" class="d-block w-100 rounded"
+                                alt="Shadow Quest imagem 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/re3.jpg" class="d-block w-100 rounded"
+                                alt="Shadow Quest imagem 3">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselProduto1"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselProduto1"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Descrição do produto -->
+            <div class="col-lg-6 d-flex flex-column justify-content-center">
+                <h2 class="text-warning">Resident Evil Biohazard</h2>
+                <p class="lead">
+                    Medo e isolamento se infiltram nas paredes de uma casa de campo abandonada. "7" marca um novo início
+                    para o horror de sobrevivência com a “Visão Isolada” da visceral perspectiva em primeira pessoa.
+                </p>
+                <ul>
+                    <li> Mundo assombrado e sombrio </li>
+                    <li> Sistema de combate dinâmico </li>
+                    <li> Trilha sonora muito foda </li>
+                    <li> macabro e coisado </li>
+                </ul>
+                <div class="mt-3">
+                    <p class="price h4 mb-3">R$ 89,90</p>
+                    <button class="btn btn-warning btn-lg px-4">Comprar Agora</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Seção extra: sobre o jogo -->
+        <section class="mt-5">
+            <h4 class="text-warning">Sobre o jogo</h4>
+            <p>
+                Resident Evil 7 biohazard é o próximo grande lançamento da renomada série Resident Evil e cria um novo
+                curso para a franquia ao trazer à tona suas raízes e abrir a porta pra uma experiência de horror
+                realmente aterrorizante. Uma mudança dramática na série para uma visão em primeira pessoa em um estilo
+                fotorrealista, gerido pelo novo RE Engine da Capcom, Resident Evil 7 traz um nível de imersão sem
+                precedentes que torna a trama de horror mais próxima e pessoal.
+            </p>
+            <p>
+                Passado na área rural dos Estados Unidos atualmente e após os dramáticos eventos de Resident Evil® 6,
+                jogadores vivenciam o terror diretamente em uma perspectiva de primeira pessoa. Resident Evil 7
+                incorpora os elementos de exploração e a atmosfera tensa que são marca registrada da série e que criaram
+                o "sobrevivência ao terror" cerca de vinte anos atrás. Enquanto isso, uma atualização completa dos
+                sistemas de jogo simultaneamente impulsionam a experiência do sobrevivência ao terror a um próximo
+                nível.
+            </p>
+            <p>
+                Prepare-se para entrar em um pesadelo aterrorizante como nunca antes em Resident Evil 7 biohazard.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-center text-secondary py-4 mt-auto">
+        <p class="mb-0">© 2025 NuPlay - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

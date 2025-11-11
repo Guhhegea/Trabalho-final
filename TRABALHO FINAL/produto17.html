@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silent hill 2 - GuPlay</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 shadow-sm fixed-top">
+        <div class="container flex-column flex-lg-row justify-content-between align-items-center">
+            <!-- LOGO -->
+            <a class="navbar-brand fw-bold text-warning fs-2 logo mb-2 mb-lg-0" href="index.html">
+                🎮 GuPlay
+            </a>
+
+            <!-- TOGGLER MOBILE -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- LINKS + PESQUISA -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav mx-auto text-center">
+                    <li class="nav-item mx-3"><a class="nav-link active" href="index.html">Início</a></li>
+                    <li class="nav-item mx-3"><a class="nav-link" href="#featured">Destaques</a></li>
+                    <li class="nav-item mx-3"><a class="nav-link" href="#discounts">Promoções</a></li>
+                    <li class="nav-item mx-3"><a class="nav-link" href="#bestsellers">Mais vendidos</a></li>
+                </ul>
+
+                <!-- BARRA DE PESQUISA -->
+                <form class="d-flex mt-3 mt-lg-0 position-relative search-bar">
+                    <input id="search" class="form-control me-2" type="search" placeholder="🔍 Buscar jogos..."
+                        aria-label="Pesquisar">
+                    <button class="btn btn-warning" type="button">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Conteúdo do produto -->
+    <main class="container my-5 flex-grow-1">
+        <div class="row">
+            <div class="col-lg-6 mb-4">
+                <!-- Carrossel de imagens -->
+                <div id="carouselProduto1" class="carousel slide rounded shadow" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded">
+                        <div class="carousel-item active">
+                            <img src="img/sh1.jpg" class="d-block w-100 rounded" alt="Shadow Quest imagem 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/sh2.jpg" class="d-block w-100 rounded" alt="Shadow Quest imagem 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/sh3.jpg" class="d-block w-100 rounded" alt="Shadow Quest imagem 3">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselProduto1"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselProduto1"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Descrição do produto -->
+            <div class="col-lg-6 d-flex flex-column justify-content-center">
+                <h2 class="text-warning">Silent hill 2</h2>
+                <p class="lead">
+                    Chamo-me... Maria," diz a mulher sorrindo. O rosto, a voz... é igual a ela.
+                </p>
+                <ul>
+                    <li> Mundo aberto imersivo</li>
+                    <li> Sistema de combate dinâmico</li>
+                    <li> Trilha sonora orquestrada</li>
+                    <li> Com muito terror </li>
+                </ul>
+                <div class="mt-3">
+                    <p class="price h4 mb-3">R$ 349,90</p>
+                    <button class="btn btn-warning btn-lg px-4">Comprar Agora</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Seção extra: sobre o jogo -->
+        <section class="mt-5">
+            <h4 class="text-warning">Sobre o jogo</h4>
+            <p>
+                Tendo recebido uma carta de sua falecida esposa,
+                James dirige-se ao local onde compartilharam muitas lembranças,
+                na esperança de vê-la mais uma vez: Silent Hill.
+                Lá, à beira do lago, ele encontra uma mulher estranhamente parecida com ela...
+
+                "Meu nome... é Maria," a mulher sorri. Seu rosto, sua voz... Ela é exatamente como ela.
+
+                Vivencie uma aula magistral de terror psicológico — elogiado como o melhor da série — no hardware mais
+                recente, com visuais arrepiantes e sons viscerais.
+
+                Gráficos e som de última geração
+
+                Com ray tracing e outros aprimoramentos técnicos de ponta, o mundo de SILENT HILL e sua ambientação
+                perturbadora estão ainda mais reais do que antes.
+                E com a inclusão de novas paisagens sonoras envolventes, você vai se sentir como se estivesse no meio de
+                tudo.
+            </p>
+            <p>
+                Explore os ambientes icônicos de Silent Hill, desde as ruas enevoadas da cidade até os corredores
+                claustrofóbicos de hospitais abandonados, enquanto desvenda os segredos sombrios que cercam a cidade.
+            </p>
+            <p>
+                Prepare-se para enfrentar seus piores pesadelos em Silent Hill 2, onde cada esquina esconde um novo
+                horror e cada decisão pode levar a diferentes desfechos.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-center text-secondary py-4 mt-auto">
+        <p class="mb-0">© 2025 NuPlay - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
